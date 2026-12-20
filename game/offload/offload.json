@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "note": "J18 offload: methods of the TypeScript converted to C# (dev-game offload ...). Edit with the tool only.",
+  "entries": [
+    {
+      "key": "ts/school.ts:School.deposit",
+      "module": "src/school.js",
+      "class": "School",
+      "method": "deposit",
+      "state": "on",
+      "bindings": [],
+      "files": {
+        "src/school.js": "fac4ee183a2a6d799dac1e7f0a682fd559a405f80d0a1964a62c7e9d924dec50"
+      },
+      "ts": {
+        "ts/school.ts": "32f59928acbab52e879a2d84b928e6ed0ead239b01a5bcd4bcbbb05b56cb0bfd"
+      },
+      "declarations": "5557946fffc2184a59416714c7c3ae97d3d5dc7daea357feb889f1cbebf8420c",
+      "cs": "offload/School_deposit.g.cs",
+      "loops": [
+        {
+          "at": "ts/school.ts:247",
+          "parallel": false,
+          "why": "g.acc[g.key(this.px[i], this.py[i], this.pz[i])] is written at an index (g.key(this.px[i], this.py[i], this.pz[i])) other iterations may also write"
+        }
+      ],
+      "converted": "2026-12-19T07:03:16.838Z",
+      "check": {
+        "when": "2026-12-19T07:03:47.762Z",
+        "calls": 962,
+        "failedCalls": 0,
+        "threads": 16,
+        "tolerance": "abs or rel 1e-6 (the larger)",
+        "worst": {
+          "maxAbs": 0
+        }
+      }
+    },
+    {
+      "key": "ts/school.ts:School.step",
+      "module": "src/school.js",
+      "class": "School",
+      "method": "step",
+      "state": "on",
+      "bindings": [
+        "src/school.js:ROCK_TOPS",
+        "src/world.js:ROCKS",
+        "src/world.js:grid"
+      ],
+      "files": {
+        "src/school.js": "fac4ee183a2a6d799dac1e7f0a682fd559a405f80d0a1964a62c7e9d924dec50",
+        "src/util.js": "a09d8a60393ae16e2646272414e699c9900646476fa316b18b6c09e77e0d0779",
+        "src/world.js": "39a07b0867b1ce8ec004e8ddbec4ef9e79f78a54d87abf46359b964230de4d61"
+      },
+      "ts": {
+        "ts/school.ts": "32f59928acbab52e879a2d84b928e6ed0ead239b01a5bcd4bcbbb05b56cb0bfd",
+        "ts/util.ts": "bbde4b02713d72c0b22d400889235f2e874f99ed5e3e30fbab6cb70c904f3266",
+        "ts/world.ts": "ae3f69a6a20ca6fc5a59b8a10e7addee0198bc776e5d09ac4900b0137ceff333"
+      },
+      "declarations": "2b162c66bc61e4f6ed5e1a08bc861c4cf16a341f7af82e83e900f9b038d8ec62",
+      "cs": "offload/School_step.g.cs",
+      "loops": [
+        {
+          "at": "ts/school.ts:101",
+          "parallel": false,
+          "why": "cnt[c] is written at an index (c) other iterations may also write"
+        },
+        {
+          "at": "ts/school.ts:106",
+          "parallel": false,
+          "why": "start[c + 1] is written at an index (c + 1) other iterations may also write"
+        },
+        {
+          "at": "ts/school.ts:107",
+          "parallel": false,
+          "why": "cur[cellOf[i]] is written at an index (cellOf[i]) other iterations may also write"
+        },
+        {
+          "at": "ts/school.ts:127",
+          "parallel": true,
+          "why": "each iteration writes only its own elements (through 1 index array, checked to be a permutation at run time)"
+        },
+        {
+          "at": "ts/school.ts:211",
+          "parallel": true,
+          "why": "each iteration writes only its own elements ; sums cx, cy, cz added up in chunk order"
+        }
+      ],
+      "converted": "2026-12-19T07:02:45.702Z",
+      "check": {
+        "when": "2026-12-19T07:03:15.477Z",
+        "calls": 962,
+        "failedCalls": 0,
+        "threads": 16,
+        "tolerance": "abs or rel 1e-6 (the larger)",
+        "worst": {
+          "maxAbs": 0
+        }
+      }
+    },
+    {
+      "key": "ts/school.ts:School.write",
+      "module": "src/school.js",
+      "class": "School",
+      "method": "write",
+      "state": "on",
+      "bindings": [],
+      "files": {
+        "src/school.js": "fac4ee183a2a6d799dac1e7f0a682fd559a405f80d0a1964a62c7e9d924dec50"
+      },
+      "ts": {
+        "ts/school.ts": "32f59928acbab52e879a2d84b928e6ed0ead239b01a5bcd4bcbbb05b56cb0bfd"
+      },
+      "declarations": "8372e1320ec1f417473a205c0ccad9144fc179e8946649208cf01551b1aa55a2",
+      "cs": "offload/School_write.g.cs",
+      "loops": [
+        {
+          "at": "ts/school.ts:254",
+          "parallel": true,
+          "why": "each iteration writes only its own elements (strided by o+=12)"
+        }
+      ],
+      "converted": "2026-12-19T07:03:49.093Z",
+      "check": {
+        "when": "2026-12-19T07:04:22.055Z",
+        "calls": 962,
+        "failedCalls": 0,
+        "threads": 16,
+        "tolerance": "abs or rel 1e-6 (the larger)",
+        "worst": {
+          "maxAbs": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "reef-school",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/three": "0.174.0",
+    "typescript": "5.7.3"
+  }
+}
