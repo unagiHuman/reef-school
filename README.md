@@ -47,6 +47,7 @@ npm run build   # ts/ → src/
 
 ## 素材とライセンス
 
+- このリポジトリのコード：[MIT License](LICENSE)。
 - 砂と岩の画像（`game/src/assets/ground/`）：[Poly Haven](https://polyhaven.com/) の sand_03・rocks_ground_02・coast_sand_rocks_02（CC0 1.0）。
 - three.js：[MIT License](https://github.com/mrdoob/three.js/blob/dev/LICENSE)。このリポジトリには含めず、`browser.html` が CDN から読みます。
 - 魚の形と模様は、すべてコードで作っています（画像は使っていません）。
