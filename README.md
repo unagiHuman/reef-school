@@ -43,7 +43,7 @@ npm run build   # ts/ → src/
 | `game/offload/` | エンジンの道具が `school.ts` の群れの計算から作った C#（エンジンの上では、この C# が JS の代わりに動く）。参考として置いています |
 | `game/Program.cs` | エンジンの上で動かすときの入口（エンジンを起動するだけ） |
 
-エンジン本体と、エンジンの上で build するための SDK は、まだ公開していません。
+エンジン本体は [unagiHuman/LLMGameEngine](https://github.com/unagiHuman/LLMGameEngine) で公開しています（MIT、開発中）。エンジンの上で build するためのビルド済み SDK は、まだ配布していません。
 
 ## 素材とライセンス
 
